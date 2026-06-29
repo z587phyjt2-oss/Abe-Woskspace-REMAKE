@@ -1,0 +1,168 @@
+:root {
+    --color-bg: #FDFCF9; /* Crema cálido */
+    --color-text: #4A4A4A; /* Gris oscuro suave */
+    --color-text-light: #8A8A8A;
+    --color-accent: #D1C7BE; /* Tono arena */
+    --color-bg-soft: #F5F2EE;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+    --transition-speed: 0.4s;
+}
+
+/* Dark Mode Variables */
+body.dark-mode {
+    --color-bg: #121212;
+    --color-text: #EAEAEA;
+    --color-text-light: #888888;
+    --color-accent: #333333;
+    --color-bg-soft: #1E1E1E;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    overflow-x: hidden;
+    cursor: default;
+    font-weight: 300;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-bg); }
+::-webkit-scrollbar-thumb {
+    background: var(--color-accent);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover { background: #bcb2a8; }
+
+/* Animación de carga */
+#loader-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--color-bg);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loader-text {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    font-weight: 400;
+    color: var(--color-text);
+    animation: fadeOut 0.6s ease forwards;
+}
+
+@keyframes fadeOut {
+    0% { opacity: 0; transform: translateY(10px); }
+    50% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; visibility: hidden; }
+}
+
+.fade-in { animation: fadeIn var(--transition-speed) ease; }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Ajustes Dark Mode para componentes */
+body.dark-mode .navbar { background: rgba(18, 18, 18, 0.85); border-bottom: 1px solid #333; }
+body.dark-mode .mobile-nav { background: var(--color-bg); box-shadow: 2px 0 10px rgba(0,0,0,0.3); }
+body.dark-mode .product-image-wrapper { background: var(--color-bg-soft); }
+body.dark-mode .carousel-btn,
+body.dark-mode .carousel-indicator { background: rgba(18, 18, 18, 0.8); color: #fff; }
+body.dark-mode .lightbox { background: rgba(18, 18, 18, 0.97); }
+body.dark-mode .tag-new { background: rgba(255, 255, 255, 0.9); color: #000; }
+body.dark-mode .kofi-btn { background: #fff; color: #000; }
+body.dark-mode .kofi-btn:hover { background: #ccc; }
+
+.theme-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: var(--color-text);
+    transition: opacity 0.3s;
+    padding: 0 10px;
+}
+.theme-toggle:hover { opacity: 0.6; }
+
+/* Transición suave para Magnetic Buttons */
+.magnetic, .magnetic-tilt .product-image-wrapper {
+    transition: transform 0.2s ease-out;
+}
+
+/* Footer Minimalist */
+.site-footer {
+    margin-top: 100px;
+    padding: 60px 40px 40px;
+    border-top: 1px solid var(--color-accent);
+    text-align: center;
+}
+.footer-logo {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--color-text);
+    opacity: 0.15;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.footer-social a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+.footer-social a:hover { color: var(--color-text); }
+.footer-copyright {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+    letter-spacing: 1px;
+}
+
+/* Load More Button */
+.load-more-wrapper {
+    text-align: center;
+    padding: 40px 20px 100px;
+}
+.load-more-btn {
+    background: transparent;
+    border: 1px solid var(--color-text);
+    color: var(--color-text);
+    padding: 15px 40px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-family: var(--font-body);
+}
+.load-more-btn:hover {
+    background: var(--color-text);
+    color: var(--color-bg);
+}
+.product-card.hidden-item { display: none !important; }

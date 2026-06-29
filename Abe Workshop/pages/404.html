@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 | Abe Workshop</title>
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .error-container {
+            min-height: 100vh; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center;
+            padding: 20px; margin-top: -80px;
+        }
+        .error-code { font-family: 'Playfair Display', serif; font-size: 10rem; font-weight: 400; line-height: 1; opacity: 0.2; }
+        .error-title { font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 400; margin-bottom: 20px; }
+        .error-message { font-family: 'Lato', sans-serif; font-size: 1rem; color: #8A8A8A; margin-bottom: 50px; letter-spacing: 1px; max-width: 500px; }
+        .error-btn { text-decoration: none; color: #4A4A4A; border: 1px solid #4A4A4A; padding: 14px 40px; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; border-radius: 25px; transition: all 0.3s ease; font-family: 'Lato', sans-serif; }
+        .error-btn:hover { background: #4A4A4A; color: #FDFCF9; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobile-menu"><span></span><span></span><span></span></div>
+        <a href="index.html" class="nav-logo">ABE WORKSHOP</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/portfolio.html">Portfolio</a></li>
+            <li><a href="pages/evolution.html">Evolution</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><button class="theme-toggle">🌙</button></li>
+        </ul>
+    </nav>
+
+    <div class="mobile-nav" id="mobile-nav">
+        <span class="close-mobile-nav" id="close-nav">&times;</span>
+        <a href="index.html">Home</a>
+        <a href="pages/portfolio.html">Portfolio</a>
+        <a href="pages/evolution.html">Evolution</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+        <button class="theme-toggle">🌙</button>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <main class="fade-in error-container" id="main-content">
+        <div class="error-code">404</div>
+        <h1 class="error-title">Lost in the Studio</h1>
+        <p class="error-message">Oops. The page you are looking for got lost among the fabrics and designs. Let's get you back to a safe place.</p>
+        <a href="index.html" class="error-btn">Back to Home</a>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

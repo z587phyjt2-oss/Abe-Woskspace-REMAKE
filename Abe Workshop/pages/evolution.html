@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolution | Abe Workshop</title>
+    <link rel="icon" href="../assets/icons/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/evolution.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <div id="loader-wrapper"><div class="loader-text">Abe Workshop</div></div>
+
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobile-menu"><span></span><span></span><span></span></div>
+        <a href="../index.html" class="nav-logo">ABE WORKSHOP</a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="evolution.html">Evolution</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button class="theme-toggle">🌙</button></li>
+        </ul>
+    </nav>
+
+    <div class="mobile-nav" id="mobile-nav">
+        <span class="close-mobile-nav" id="close-nav">&times;</span>
+        <a href="../index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="evolution.html">Evolution</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-toggle">🌙</button>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <main class="fade-in evolution-page" id="main-content">
+        <div class="page-header">
+            <h2>Evolution</h2>
+            <p class="subtitle">A timeline of my progress and design milestones.</p>
+
+            <div class="filters evo-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Pets">Pets</button>
+                <button class="filter-btn" data-filter="House">House</button>
+                <button class="filter-btn" data-filter="Buildings">Buildings</button>
+            </div>
+        </div>
+
+        <div class="timeline-grid">
+            <div class="timeline-item" data-category="Pets">
+                <div class="timeline-img">
+                    <img src="../assets/images/FirtsPet1.PNG" alt="First Pets" loading="lazy">
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">30 March 2025</span>
+                    <h3>Firts Pets [RP Style]</h3>
+                    <p>On April 30, 2025, I started my "Adopts Me / Overlook Bay"-style pet category.</p>
+                </div>
+            </div>
+
+            <!-- BUG CORREGIDO: faltaba la comilla de cierre en data-category="Pets" -->
+            <div class="timeline-item" data-category="Pets">
+                <div class="timeline-img">
+                    <img src="../assets/images/Pets2.PNG" alt="Pets Version 2" loading="lazy">
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">8 Jun 2025</span>
+                    <h3>Pets Version 2</h3>
+                    <p>I practiced a few times for this pack.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-category="Pets">
+                <div class="timeline-img">
+                    <img src="../assets/images/Pets3.PNG" alt="Pets Version 3" loading="lazy">
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">19 July 2025</span>
+                    <h3>Version 3 Of My Pet RP Pack!</h3>
+                    <p>I worked for a little over a month, creating a new mascot every day.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-category="Pets">
+                <div class="timeline-img">
+                    <img src="../assets/images/Pets4.PNG" alt="Pets Version 4" loading="lazy">
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">1 August 2025</span>
+                    <h3>Version 4 Of My Pet RP Pack!</h3>
+                    <p>My second-to-last Pet Pack!</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-category="Pets">
+                <div class="timeline-img">
+                    <img src="../assets/images/Pets5.PNG" alt="Pets Version 5" loading="lazy">
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">26 Jun 2026</span>
+                    <h3>Version 5 Of My Pet RP Pack!</h3>
+                    <p>My latest pet pack—I'm currently working on improving it—and every new pet will be posted here.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox con carrusel: flechas + indicador + imagen -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox" id="close-lightbox">&times;</span>
+        <button class="lb-arrow lb-arrow-prev" id="lb-prev" aria-label="Previous image">&#8249;</button>
+        <img src="" id="lightbox-img" alt="Enlarged image">
+        <button class="lb-arrow lb-arrow-next" id="lb-next" aria-label="Next image">&#8250;</button>
+        <div class="lb-counter" id="lb-counter"></div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-logo">ABE WORKSHOP</div>
+        <div class="footer-social">
+            <a href="https://twitter.com/" target="_blank">Twitter</a>
+            <a href="https://discord.gg/" target="_blank">Discord</a>
+            <a href="https://www.roblox.com/" target="_blank">Roblox</a>
+        </div>
+        <div class="footer-copyright">© 2024 Abe Workshop. All rights reserved.</div>
+    </footer>
+
+    <script src="../js/app.js"></script>
+    <script src="../js/evolution.js"></script>
+</body>
+</html>
